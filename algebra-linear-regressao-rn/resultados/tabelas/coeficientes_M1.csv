@@ -1,0 +1,3 @@
+coeficiente,estimativa,erro_padrao,t,p_valor,ic95_inf,ic95_sup
+"b0 (intercepto, °C)",27.496904,0.188246,146.068915,0.000000,27.115481,27.878327
+"b1 (tendência, °C/ano)",0.003732,0.006390,0.584050,0.562731,-0.009216,0.016681
